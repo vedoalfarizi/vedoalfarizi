@@ -34,7 +34,7 @@ I am a professional **Backend Engineer** focused on building resilient, high-tra
 
 * **Location:** Bukittinggi, West Sumatra 🇮🇩
 * **Specialty:** Available for discussions on backend architecture, system scalability, or digitalizing local businesses.
-* **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/vedo-alfarizi-56a04b145)
+* **LinkedIn:** [linkedin.com/in/vedoalfarizi](https://linkedin.com/in/vedo-alfarizi-56a04b145)
 
 ---
 
